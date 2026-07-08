@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <nav class="bg-white shadow flex items-center justify-between h-14">
+        <!-- left -->
+        <div class="w-[320px] flex items-center gap-[2.3px]">
+            <img src="facebook-brands-solid.png" class="w-[50px] h-[50px] ml-[10px] mt-[0.5px]" alt="Facebook">
+            <div class="flex items-center bg-gray-100 rounded-full px-3 h-10">
+
+                <img src="search.svg" class="w-[21px] mt-[2px]" alt="">
+
+                <input class="w-[250px] h-[40px] rounded-[50px] w-full pl-[5px] bg-transparent pb-[5px] placeholder-[#65686C]"  type="text" placeholder="Search Facebook">
+
+             </div>
+        </div>
+            <!-- center -->
+                <div class="flex-1 flex justify-center gap-[9px]">
+
+            <!-- Home -->
+            <div class="w-[112px] h-[56px] flex justify-center items-center border-b-[3px] border-[#1877F2] cursor-pointer">
+                <i class="bi bi-house-door-fill text-[26px] text-[#1877F2]"></i>
+            </div>
+
+            <!-- Friends -->
+            <div class="w-[112px] h-[56px] flex items-center justify-center cursor-pointer hover:bg-[#F2F2F2] rounded-[15px]">
+                <i class="bi bi-people-fill text-[26px] text-[#65676B]"></i>
+            </div>
+
+            <!-- reels -->
+            <div class="w-[112px] h-[56px] flex items-center justify-center hover:bg-[#F2F2F2] rounded-[8px] cursor-pointer">
+                <img src="reels.png" class="w-[35px] h-[35px]" alt="Watch">
+            </div>
+
+            <!-- Marketplace -->
+            <div class="w-[112px] h-[56px] flex items-center justify-center cursor-pointer hover:bg-[#F2F2F2] rounded-[15px]">
+                <i class="bi bi-shop text-[26px] text-[#65676B]"></i>
+            </div>
+
+            <!-- Groups -->
+            <div class="w-[112px] h-[56px] flex items-center justify-center cursor-pointer hover:bg-[#F2F2F2] rounded-[15px]">
+                <i class="fa-solid fa-people-line text-[26px] text-[#65676B]"></i>
+            </div>
+
+        </div>
+
+
+        <!-- right -->
+        <div class="w-[345px] flex justify-end items-center gap-[8px] pr-[22px]">
+                 <!-- Menu -->
+            <div class="w-[40px] h-[40px] rounded-full bg-[#E4E6EB] flex items-center justify-center cursor-pointer hover:bg-[#D8DADF]">
+                <i class="bi bi-grid-3x3-gap-fill text-[20px]"></i>
+            </div>
+
+            <!-- Messenger -->
+            <div class="w-[40px] h-[40px] rounded-full bg-[#E4E6EB] flex items-center justify-center cursor-pointer hover:bg-[#D8DADF]">
+                <i class="bi bi-messenger text-[20px]"></i>
+            </div>
+
+            <!-- Notifications -->
+            <div class="relative">
+
+                <div class="w-[40px] h-[40px] rounded-full bg-[#E4E6EB] flex items-center justify-center cursor-pointer hover:bg-[#D8DADF]">
+                    <i class="bi bi-bell-fill text-[20px]"></i>
+                </div>
+
+                <!-- Notification Badge -->
+                <div class="absolute top-[-4px] right-[-2px] w-[19px] h-[19px] rounded-full bg-[#E41E3F] text-white text-[11px] font-semibold flex items-center justify-center">
+                    20+
+                </div>
+
+            </div>
+
+            <!-- Profile -->
+            <div class="relative cursor-pointer">
+
+                <img src="fbprof.jpg"
+                    class="w-[40px] h-[40px] rounded-full object-cover"
+                    alt="Profile">
+
+                <!-- Online Indicator -->
+                   <!-- Down Arrow -->
+                <div class="absolute bottom-[-1px] right-[-1px] w-[16px] h-[16px] rounded-full bg-[#E4E6EB] border-[2px] border-white flex items-center justify-center">
+
+                    <i class="bi bi-chevron-down text-[10px] text-[#050505]"></i>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+</body>
+</html>
