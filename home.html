@@ -12,6 +12,7 @@
             padding: 0;
             margin: 0;
             box-sizing: border-box;
+            
         }
     </style>
 </head>
@@ -33,7 +34,7 @@
 
             <!-- Home -->
             <div class="w-[112px] h-[56px] flex justify-center items-center border-b-[3px] border-[#1877F2] cursor-pointer">
-                <i class="bi bi-house-door-fill text-[26px] text-[#1877F2]"></i>
+                <i class="fa-solid fa-house text-[24px]" style="color: #0866ff;"></i>
             </div>
 
             <!-- Friends -->
@@ -43,7 +44,7 @@
 
             <!-- reels -->
             <div class="w-[112px] h-[56px] flex items-center justify-center hover:bg-[#F2F2F2] rounded-[8px] cursor-pointer">
-                <img src="reels.png" class="w-[35px] h-[35px]" alt="Watch">
+                <img src="reels.png" class="w-[36px] mt-[3px] h-[36px]" alt="Watch">
             </div>
 
             <!-- Marketplace -->
@@ -52,7 +53,7 @@
             </div>
 
             <!-- Groups -->
-            <div class="w-[112px] h-[56px] flex items-center justify-center cursor-pointer hover:bg-[#F2F2F2] rounded-[15px]">
+            <div class="w-[112px] h-[56px] mt-[3px] flex items-center justify-center cursor-pointer hover:bg-[#F2F2F2] rounded-[15px]">
                 <i class="fa-solid fa-people-line text-[26px] text-[#65676B]"></i>
             </div>
 
@@ -79,7 +80,7 @@
                 </div>
 
                 <!-- Notification Badge -->
-                <div class="absolute top-[-4px] right-[-2px] w-[19px] h-[19px] rounded-full bg-[#E41E3F] text-white text-[11px] font-semibold flex items-center justify-center">
+                <div class="absolute top-[-4px] right-[-13px] w-[34px] h-[19px] rounded-full bg-[#E41E3F] text-white text-[11px] font-semibold flex items-center justify-center">
                     20+
                 </div>
 
@@ -88,9 +89,7 @@
             <!-- Profile -->
             <div class="relative cursor-pointer">
 
-                <img src="fbprof.jpg"
-                    class="w-[40px] h-[40px] rounded-full object-cover"
-                    alt="Profile">
+                <img src="fbprof.jpg" class="w-[40px] h-[40px] rounded-full object-cover hover:brightness-[0.92] transition-all duration-150" alt="Profile">
 
                 <!-- Online Indicator -->
                    <!-- Down Arrow -->
@@ -102,5 +101,105 @@
             </div>
         </div>
     </nav>
+
+    <div class="bg-gray-100">
+
+        
+        <!-- Left Sidebar -->
+        <div class="w-[360px] pl-[10px] pt-[18px]">
+
+            <!-- Profile -->
+            <div class="flex items-center h-[52px] gap-[12px] pl-[8px] mb-[3px] rounded-[10px] hover:bg-[#E4E6EB] cursor-pointer">
+                <img src="bmw.jpg" class="w-[36px] h-[36px] rounded-full" alt="">
+                <p class="text-[15px] font-medium">Anas Anas</p>
+            </div>
+
+            <!-- Meta AI -->
+            <div class="flex items-center h-[52px] gap-[12px] pl-[8px] mb-[3px] rounded-[10px] hover:bg-[#E4E6EB] cursor-pointer">
+                <img src="metaai.png" class="w-[34px] h-[34px]" alt="">
+                <p class="text-[15px] font-medium">Meta AI</p>
+            </div>
+
+            <!-- Friends -->
+            <div class="flex items-center h-[52px] gap-[12px] pl-[8px] mb-[3px] rounded-[10px] hover:bg-[#E4E6EB] cursor-pointer">
+                <img src="friends.png" class="w-[34px] h-[34px]" alt="">
+                <p class="text-[15px] font-medium">Friends</p>
+            </div>
+
+            <!-- Memories -->
+            <div class="flex items-center h-[52px] gap-[12px] pl-[8px] mb-[3px] rounded-[10px] hover:bg-[#E4E6EB] cursor-pointer">
+                <img src="memories.png" class="w-[34px] h-[34px]" alt="">
+                <p class="text-[15px] font-medium">Memories</p>
+            </div>
+
+            <!-- Saved -->
+            <div class="flex items-center h-[52px] gap-[12px] pl-[8px] mb-[3px] rounded-[10px] hover:bg-[#E4E6EB] cursor-pointer">
+                <img src="saved.png" class="w-[34px] h-[30px]" alt="">
+                <p class="text-[15px] font-medium">Saved</p>
+            </div>
+
+            <!-- Groups -->
+            <div class="flex items-center h-[52px] gap-[12px] pl-[8px] mb-[3px] rounded-[10px] hover:bg-[#E4E6EB] cursor-pointer">
+                <img src="groups.png" class="w-[34px] h-[34px] ml-[1px]" alt="">
+                <p class="text-[15px] font-medium">Groups</p>
+            </div>
+
+            <!-- Reels -->
+            <div class="flex items-center h-[52px] gap-[12px] pl-[8px] mb-[3px] rounded-[10px] hover:bg-[#E4E6EB] cursor-pointer">
+                <img src="reeels.png" class="w-[27px] h-[27px] ml-[4px]" alt="">
+                <p class="text-[15px] font-medium">Reels</p>
+            </div>
+
+            <!-- Marketplace -->
+            <div class="flex items-center h-[52px] gap-[12px] pl-[8px] mb-[3px] rounded-[10px] hover:bg-[#E4E6EB] cursor-pointer">
+                <img src="marketplace.png" class="w-[31px] h-[31px]" alt="">
+                <p class="text-[15px] font-medium">Marketplace</p>
+            </div>
+
+            <!-- Feeds -->
+            <div class="flex items-center h-[52px] gap-[12px] pl-[8px] mb-[3px] rounded-[10px] hover:bg-[#E4E6EB] cursor-pointer">
+                <img src="feeds.png" class="w-[31px] h-[31px]" alt="">
+                <p class="text-[15px] font-medium">Feeds</p>
+            </div>
+
+            <!-- Events -->
+            <div class="flex items-center h-[52px] gap-[12px] pl-[8px] mb-[3px] rounded-[10px] hover:bg-[#E4E6EB] cursor-pointer">
+                <img src="events.png" class="w-[28px] h-[28px]" alt="">
+                <p class="text-[15px] font-medium">Events</p>
+            </div>
+
+            <!-- See More -->
+            <div class="flex items-center h-[52px] gap-[12px] pl-[8px] mb-[3px] rounded-[10px] hover:bg-[#E4E6EB] cursor-pointer">
+
+                <div class="w-[36px] h-[36px] rounded-full bg-[#D8DADF] flex justify-center items-center">
+                    <i class="bi bi-chevron-down text-[14px]"></i>
+                </div>
+
+                <p class="text-[15px] font-medium">See more</p>
+
+            </div>
+
+            <!-- Divider -->
+            <div class="border-b border-[#CED0D4] mt-[6px] mb-[16px] mx-[8px]">
+
+            </div>
+
+            <!-- Footer -->
+            <div class="pt-[30px] pl-[8px] text-[13px] text-[#65676B] font-semibold">
+
+                <span class="cursor-pointer hover:underline">Privacy</span> ·
+                <span class="cursor-pointer hover:underline">Terms</span> ·
+                <span class="cursor-pointer hover:underline">Advertising</span> ·
+                <span class="cursor-pointer hover:underline">Ad choices</span> ·
+                <span class="cursor-pointer hover:underline">Cookies</span> ·
+
+                <p class="text-[13px] text-[#65676B] font-semibold cursor-pointer">
+                    More
+                </p>
+
+            </div>
+
+        </div>
+    </div>
 </body>
 </html>
