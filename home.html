@@ -34,7 +34,7 @@
     
 </head>
 <body>
-    <nav class="w-full bg-white shadow flex items-center justify-between h-14 fixed z-[10]">
+    <nav class="w-full bg-white shadow flex items-center justify-between h-14 fixed z-[1000]">
         <!-- left -->
         <div class="w-[320px] flex items-center gap-[2.3px]">
             <img src="facebook-brands-solid.png" class="w-[50px] h-[50px] ml-[10px] mt-[0.5px] cursor-pointer" alt="Facebook">
@@ -69,7 +69,7 @@
                 <i class="bi bi-shop text-[26px] text-[#65676B]"></i>
             </div>
 
-            <!-- Groups -->
+            <!-- Games -->
             <div class="w-[112px] h-[56px] mt-[3px] flex items-center justify-center cursor-pointer hover:bg-[#F2F2F2] rounded-[15px]">
                 <i class="fa-classic fa-solid fa-gamepad text-[26px] text-[#65676B]"></i>
             </div>
@@ -262,13 +262,13 @@
                 </div>
 
                 <!-- Plus Button -->
-                <div class="flex justify-center mt-[-20px] relative z-10">
+                <div class="flex justify-center ml-[37px] mt-[-20px] absolute z-1">
                     <div class="w-[38px] h-[38px] rounded-full bg-[#0866FF] border-[4px] border-white flex justify-center items-center">
                         <i class="bi bi-plus text-white text-[22px]"></i>
                     </div>
                 </div>
 
-                <p class="text-[13px] font-semibold text-center mt-[1px]">
+                <p class="text-[13px] font-semibold text-center mt-[18px]">
                     Create story
                 </p>
 
@@ -737,5 +737,81 @@
     </div>
 </div>
     
-</body>
+
+
+
+
+        <!------------- Right sidebar -------------------->
+        <div class="fixed top-[76px] right-[95px] w-[390px]">
+
+            <!-- Sponsored -->
+            <h3 class="text-[19px] font-semibold text-[#65676B] ml-[9px]">
+                Sponsored
+            </h3>
+
+                <!-- Ad 1 -->
+                <div class="flex items-center gap-[6px] p-[8px] rounded-xl cursor-pointer hover:bg-[#E4E6EB] transition">
+
+                    <img src="sponser1.jpg"
+                        class="w-[210px] h-[200px] rounded-lg object-cover">
+
+                    <div>
+
+                        <p class="text-[18px] font-medium">
+                            Create from scratches.
+                        </p>
+
+                        <p class="text-[13px] text-[#65676B]">
+                            adobe.com
+                        </p>
+
+                    </div>
+
+                </div>
+
+            <!-- Ad 2 -->
+            <div class="flex items-center gap-[6px] p-[8px] rounded-xl cursor-pointer hover:bg-[#E4E6EB] transition mt-[2px]">
+
+                <img src="sponser2.jpg" class="w-[210px] h-[200px] rounded-lg object-cover">
+
+                <div>
+
+                    <p class="text-[18px] font-medium">$180K revenue in 6 weeks</p>
+
+                    <p class="text-[13px] text-[#65676B]">replit.com</p>
+
+                </div>
+
+            </div>
+
+            <!-- Divider -->
+            <div class="flex-col ml-[7px] mt-[8px]">
+
+                <div class="border-b border-[#CED0D4] my-[10px]"></div>
+         
+                <!-- Group Chats -->
+                <h3 class="text-[18px] font-semibold text-[#65676B] mb-[8px]">Group chats</h3>
+            
+                <div class="flex items-center gap-[12px] p-[8px] rounded-xl cursor-pointer hover:bg-[#E4E6EB] transition">
+                
+                    <div class="w-[36px] h-[36px] rounded-full bg-[#E4E6EB] flex items-center justify-center hover:bg-[#D8DADF] transition">
+                
+                        <i class="bi bi-plus-lg text-[18px]"></i>
+                
+                    </div>
+            
+                    <span class="text-[15px] font-medium">Create group chat</span>
+            
+                </div>
+            </div>
+
+        </div>
+
+        <!-- New Message Button -->
+        <!-- <div class="fixed bottom-[16px] right-[16px] w-[54px] h-[54px] rounded-full bg-white shadow-md flex justify-center items-center cursor-pointer hover:bg-[#F2F2F2] hover:shadow transition-all duration-200">
+
+            <i class="bi bi-pencil-square text-[22px] text-[#050505]"></i>
+
+        </div> -->
+    </body>
 </html>
