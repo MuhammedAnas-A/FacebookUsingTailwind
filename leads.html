@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Facebook Leads Centre</title>
+
+    <link rel="icon" href="facebook-brands-solid.png">
+</head>
+
+<body class="bg-gradient-to-br from-[#F6EFF2] via-[#E8EEF8] to-[#EDF8F2]">
+
+<div class="flex">
+
+    <!-------------------------- Sidebar ---------------------------->
+
+    <div class="fixed left-0 top-0 w-[64px] h-screen gap-[6px] bg-white border-r border-gray-200 flex flex-col items-center">
+
+        <!-- Meta Logo -->
+
+        <div class="w-[66px] h-[66px] flex justify-center items-center">
+
+            <img src="meta.png" class="w-[40px]">
+
+        </div>
+
+
+        <!-- Profile -->
+        <div class="relative mt-[2px] w-[48px] h-[48px] cursor-pointer">
+
+            <!-- Back Profile -->
+            <img src="fbprof.jpg" class="absolute top-0 left-[12px] w-[30px] h-[30px] rounded-full border-[2px] border-white">
+
+            <!-- Instagram Icon -->
+            <div class="absolute bottom-[17px] top-[13px] right-[4px] w-[15px] h-[15px] bg-white rounded-full flex items-center justify-center">
+                <img src="instagram.png" class="w-[17px] h-[17px] rounded-full">
+            </div>
+            <!-- Front Profile -->
+            <img src="fbprof.jpg" class="absolute top-[8px] left-[4px] w-[30px] h-[30px] rounded-full border-[2px] border-white">
+
+
+                <!-- Facebook Icon -->
+                <div class="absolute bottom-[8px] left-[18px] w-[17px] h-[17px] bg-white rounded-full flex items-center justify-center">
+                    <img src="facebook-brands-solid.png" class="w-[15px] h-[15px] rounded-full">
+                </div>
+
+        </div>
+
+
+        <!-- Icons -->
+
+        <div class="mt-[22px] flex flex-col items-center gap-[4px]">
+
+            <!-- Home -->
+
+            <a href="home.html">
+
+                <img src="home-solid.png" class="w-[40px] h-[40px] mt-[-25px] rounded-[10px] flex items-center justify-center hover:bg-gray-200">
+
+            </a>
+
+
+            <!-- Notification -->
+
+            <div class="relative w-[40px] h-[40px] rounded-[10px] flex items-center justify-center hover:bg-gray-200 cursor-pointer">
+
+                <img src="bell-solid.png" class="w-[34px] h-[34px]">
+
+                <div class="absolute top-[7px] right-[8px] w-[6px] h-[7px] rounded-full bg-red-600"></div>
+
+            </div>
+
+
+            <!-- Account -->
+
+            <div class="w-[40px] h-[40px] rounded-[10px] flex items-center justify-center hover:bg-gray-200 cursor-pointer">
+
+                <img src="logo2.png" class="w-[34px] h-[34px]">
+
+            </div>
+
+
+            <!-- Messenger -->
+
+            <div class="relative w-[40px] h-[40px] rounded-[10px] flex items-center justify-center hover:bg-gray-200 cursor-pointer">
+
+                <img src="chat.png" class="w-[34px] h-[34px]">
+
+                <div class="absolute top-[7px] right-[5px] w-[7px] h-[7px] rounded-full bg-red-600"></div>
+
+            </div>
+
+
+            <!-- Activity -->
+
+            <div class="w-[40px] h-[40px] rounded-[10px] flex items-center justify-center hover:bg-gray-200 cursor-pointer">
+
+                <img src="logo-3.png" class="w-[34px] h-[34px]">
+
+            </div>
+
+
+            <!-- Calendar -->
+
+            <div class="w-[40px] h-[40px] rounded-[10px] flex items-center justify-center hover:bg-gray-200 cursor-pointer">
+
+                <img src="calender.png" class="w-[22px]">
+
+            </div>
+
+
+            <!-- Horn -->
+
+            <div class="w-[40px] h-[40px] rounded-[10px] flex items-center justify-center hover:bg-gray-200 cursor-pointer">
+
+                <img src="bullhorn-solid-full.svg" class="w-[22px]">
+
+            </div>
+
+
+            <!-- Signal -->
+
+            <div class="w-[40px] h-[40px] rounded-[10px] flex items-center justify-center hover:bg-gray-200 cursor-pointer">
+
+                <img src="signal.svg" class="w-[22px]">
+
+            </div>
+
+
+            <!-- Live -->
+
+            <div class="w-[40px] h-[40px] rounded-[10px] flex items-center justify-center hover:bg-gray-200 cursor-pointer">
+
+                <img src="live.png" class="w-[32px]">
+
+            </div>
+
+
+            <!-- Leads Centre (Active) -->
+
+             <div class="w-[42px] h-[42px] rounded-[8px] bg-[#283943] flex justify-center items-center relative">
+
+                    <div class="flex justify-center items-center w-[27px] h-[21px] rounded-[6px] border-[#20262D] bg-white border-[2px]">
+                        <img class="w-[26px] h-[26px] object-cover" src="group-1.png" alt="">
+                    </div>
+                    <div class="w-[8px] h-[8px] rounded-full absolute top-[7px] right-[6px] bg-red-700">
+
+                    </div>
+            </div>
+
+            <!-- WhatsApp -->
+
+            <div class="w-[40px] h-[40px] mt-[6px] rounded-[10px] flex items-center justify-center hover:bg-gray-200 cursor-pointer">
+
+                <img src="whatsapp.png" class="w-[22px]">
+
+            </div>
+
+        </div>
+
+
+        <!-- Divider -->
+
+        <div class="w-[16px] h-[2px] bg-black ml-[-2px] mt-[20px]"></div>
+
+
+        <!-- Search -->
+
+        <div class="mt-[14px] flex flex-col items-center gap-[7px]">
+
+            <div class="w-[40px] h-[40px] rounded-[10px] flex items-center justify-center hover:bg-gray-200 cursor-pointer">
+
+                <img src="searching.svg" class="w-[28px]">
+
+            </div>
+
+            <!-- settings -->
+            <div class="w-[40px] h-[40px] rounded-[10px] flex items-center justify-center hover:bg-gray-200 cursor-pointer">
+
+                <img src="settings.svg" class="w-[26px]">
+
+            </div>
+
+        </div>
+
+
+        <!-- Help -->
+
+        <div class="mt-[8px]">
+
+            <div class="w-[36px] h-[36px] rounded-full bg-gray-100 flex items-center justify-center hover:bg-gray-200 cursor-pointer">
+
+                <img src="question.svg" class="w-[24px]">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-------------------- Header------------------- -->
+
+    <div class="ml-[64px] w-[1660px]">
+
+        <!-- Navbar starts here -->
+        <div class="w-full h-[88px] flex items-center justify-between px-[24px]">
+
+            <!-- Left -->
+            <h1 class="text-[23px] mt-[-22px] font-semibold text-[#1C1E21]">
+                Leads Centre
+            </h1>
+
+            <!-- Right -->
+            <div class="flex items-center gap-[8px] mt-[-18px]">
+
+                <div class="flex gap-[8px] mr-[12px]">
+                        <!-- Audiences -->
+                        <button class="h-[40px] px-[16px] border border-[#CED0D4] bg-[#F8F9FA] rounded-[6px] flex items-center gap-[10px] hover:bg-[#F0F2F5] transition">
+
+                            <i class="bi bi-people-fill text-[20px] text-[#65676B]"></i>
+
+                            <p class="text-[15px] font-medium">
+                                Audiences
+                            </p>
+
+                            <i class="fa-solid fa-caret-down text-[14px]"></i>
+
+                        </button>
+
+                        
+                        <!-- Download -->
+                        <button class="w-[40px] h-[40px] border border-[#CED0D4] bg-[#F8F9FA] rounded-[6px] flex justify-center items-center hover:bg-[#F0F2F5] transition">
+                            
+                            <i class="fa-solid fa-download text-[18px]"></i>
+                            
+                        </button>
+                        
+                        
+                        <!-- Notification -->
+                        <button class="relative w-[40px] h-[40px] border border-[#CED0D4] bg-[#F8F9FA] rounded-[6px] flex justify-center items-center hover:bg-[#F0F2F5] transition">
+                            
+                            <i class="fa-regular fa-bell text-[18px]"></i>
+                            
+                        </button>
+                        
+                        
+                        <!-- Settings -->
+                        <button class="w-[40px] h-[40px] border border-[#CED0D4] bg-[#F8F9FA] rounded-[6px] flex justify-center items-center hover:bg-[#F0F2F5] transition">
+                            
+                            <img src="settings.svg" class="w-[24px]">
+                            
+                        </button>
+                        
+                        
+                        <!-- Add Leads -->
+                        <button class="h-[40px] px-[18px] bg-[#0A7CDA] rounded-[6px] flex items-center gap-[10px] text-white hover:bg-[#0866C2] transition">
+                            
+                            <i class="fa-solid fa-plus text-[13px]"></i>
+                            
+                            <p class="text-[15px] font-medium">
+                                Add leads
+                            </p>
+                            
+                            <i class="fa-solid fa-caret-down text-[11px]"></i>
+                            
+                        </button>
+                    </div> 
+
+
+                    <!-- Profile -->
+                    <div class="relative w-[36px] h-[36px] cursor-pointer">
+
+                        <!-- Profile Image -->
+                        <img src="fbprof.jpg" class="w-[36px] h-[36px] rounded-full object-cover hover:brightness-95 transition">
+
+                        <!-- Facebook Badge -->
+                        <div class="absolute bottom-[-2px] right-[-2px] w-[18px] h-[18px] bg-white rounded-full flex items-center justify-center">
+                            <img src="facebook-brands-solid.png" class="w-[16px] h-[16px] rounded-full">
+                        </div>
+
+                    </div>
+
+            </div>
+
+        </div>
+
+
+
+
+            <!-------------------- Toolbar ------------------->
+            <div class="mx-[24px] mt-[-8px] bg-white border border-[#DADDE1] rounded-[6px] px-[16px] pt-[14px] pb-[16px]">
+
+                <!-- Top Row -->
+                <div class="flex justify-between items-center">
+
+                    <!-- Left -->
+                    <div class="flex items-center gap-[12px]">
+
+                        <!-- Pipeline View -->
+                        <button class="h-[40px] px-[18px] bg-[#E7F3FF] text-[#1877F2] rounded-[6px] flex items-center gap-[10px] hover:bg-[#DCEEFF] transition">
+
+                            <img src="pipeline.png" class="w-[40px] ml-[-17px]">
+
+                            <p class="text-[15px] ml-[-15px] font-semibold">Pipeline view</p>
+
+                        </button>
+
+                        <!-- Table View -->
+                        <button class="h-[40px] px-[16px] rounded-[6px] flex items-center gap-[10px] hover:bg-[#F0F2F5] transition">
+
+                            <img src="calander-2.png" class="w-[16px] mt-[1px]">
+
+                            <p class="text-[15px]">Table view</p>
+
+                        </button>
+
+                    </div>
+
+                    <!-- Hide Filters -->
+                    <button class="h-[40px] px-[18px] border border-[#CED0D4] rounded-[6px] flex items-center gap-[10px] hover:bg-[#F0F2F5] transition">
+
+                        <img src="filter.png" class="w-[22px]">
+
+                        <p class="text-[15px] font-medium">Hide filters</p>
+
+                    </button>
+
+                </div>
+
+                <!-- Bottom Row -->
+                <div class="flex items-center justify-center justify-between w-[1460px] mt-[16px]">
+
+                    <!-- Add Custom Stage -->
+                    <button class="h-[38px] px-[18px] border border-[#CED0D4] rounded-[6px] hover:bg-[#F0F2F5] transition">Add custom stage</button>
+
+                    <!-- Divider -->
+                    <div class="w-[1.6px] h-[30px] bg-black"></div>
+
+                        <!-- Bulk Edit -->
+                        <button class="h-[38px] px-[18px] border border-[#CED0D4] rounded-[6px] hover:bg-[#F0F2F5] transition">Bulk edit</button>
+
+                        <!-- Add Filters -->
+                        <div class="h-[38px] w-[220px] border border-[#CED0D4] rounded-[6px] flex items-center cursor-pointer hover:bg-[#F7F8FA] transition">
+
+                            <div class="w-[28px] h-[28px] ml-[8px] rounded-[4px] bg-[#E9F1FB] border border-[#CED0D4] flex items-center justify-center hover:bg-[#DCEBFC] transition">
+
+                                <i class="fa-solid fa-plus text-[14px] text-[#65676B]"></i>
+
+                            </div>
+
+                            <p class="ml-[14px] text-[15px] text-[#65676B]">Add filters</p>
+
+                        </div>
+
+                        <!-- Campaign -->
+                        <button class="h-[38px] px-[16px] border border-[#CED0D4] rounded-[6px] flex items-center gap-[12px] hover:bg-[#F0F2F5] transition">
+                            Campaign
+                            <i class="fa-solid fa-caret-down text-[14px]"></i>
+                        </button>
+
+                        <!-- Forms -->
+                        <button class="h-[38px] px-[16px] border border-[#CED0D4] rounded-[6px] flex items-center gap-[12px] hover:bg-[#F0F2F5] transition">
+                            Forms
+                            <i class="fa-solid fa-caret-down text-[14px]"></i>
+                        </button>
+
+                        <!-- Select Dates -->
+                        <button class="h-[38px] px-[16px] border border-[#CED0D4] rounded-[6px] flex items-center gap-[12px] hover:bg-[#F0F2F5] transition">
+                            <img src="calender.png" class="w-[22px]">
+                            Select dates
+                            <i class="fa-solid fa-caret-down text-[14px]"></i>
+                        </button>
+
+                        <!-- Status -->
+                        <button class="h-[38px] px-[16px] border border-[#CED0D4] rounded-[6px] flex items-center gap-[12px] hover:bg-[#F0F2F5] transition">
+                            Status
+                            <i class="fa-solid fa-caret-down text-[14px]"></i>
+                        </button>
+
+                        <!-- Source -->
+                        <button class="h-[38px] px-[16px] border border-[#CED0D4] rounded-[6px] flex items-center gap-[12px] hover:bg-[#F0F2F5] transition">
+                            Source
+                            <i class="fa-solid fa-caret-down text-[14px]"></i>
+                        </button>
+
+                        <!-- Assigned To -->
+                        <button class="h-[38px] px-[16px] border border-[#CED0D4] rounded-[6px] flex items-center gap-[12px] hover:bg-[#F0F2F5] transition">
+                            Assigned to
+                            <i class="fa-solid fa-caret-down text-[14px]"></i>
+                        </button>
+
+                        <!-- Labels -->
+                        <button class="h-[38px] px-[16px] border border-[#CED0D4] rounded-[6px] flex items-center gap-[12px] hover:bg-[#F0F2F5] transition">
+                            Labels
+                            <i class="fa-solid fa-caret-down text-[14px]"></i>
+                        </button>
+
+                        <!-- More -->
+                        <button class="w-[42px] h-[38px] mr-[-80px] border border-[#CED0D4] rounded-[6px] hover:bg-[#F0F2F5] transition">
+                            <i class="fa-solid fa-ellipsis"></i>
+                        </button>
+
+                </div>
+
+            </div>
+
+
+
+
+            <!-------------------- Leads  ------------------->
+            <div class="mx-[24px] mt-[18px] h-[58px] bg-[#E6E6F0] border border-[#E4E6EB] rounded-[6px] flex items-center justify-between px-[18px]">
+
+                <!-- Left Side -->
+                <div class="flex items-center">
+
+                    <!-- Intake -->
+                    <div class="flex items-center">
+
+                        <p class="text-[17px] font-semibold text-[#1877F2]">Intake leads:</p>
+
+                        <p class="ml-[5px] mt-[3px] text-[15px] font-semibold text-[#1C1E21]">28</p>
+
+                        <i class="fa-solid fa-circle-info text-[14px] text-[#606770] mt-[4px] ml-[8px] cursor-pointer"></i>
+
+                    </div>
+
+                    <!-- Divider -->
+                    <div class="w-[1px] h-[24px] bg-gray-300 mx-[34px]"></div>
+
+                    <!-- Converted -->
+                    <div class="flex items-center">
+
+                        <p class="text-[17px] font-semibold text-[#1877F2]">Converted leads:</p>
+
+                        <p class="ml-[4px] text-[15px] font-semibold text-[#1C1E21]">--</p>
+
+                        <i class="fa-solid fa-circle-info text-[14px] text-[#606770] mt-[4px] ml-[8px] cursor-pointer"></i>
+
+                    </div>
+
+                    <!-- Divider -->
+                    <div class="w-[1px] h-[24px] bg-gray-300 mx-[34px]"></div>
+
+                    <!-- Conversion Rate -->
+                    <div class="flex items-center">
+
+                        <p class="text-[17px] font-semibold text-[#1877F2]">Conversion rate:</p>
+
+                        <p class="ml-[4px] text-[15px] font-semibold text-[#1C1E21]">--</p>
+
+                        <i class="fa-solid fa-circle-info text-[14px] text-[#606770] mt-[4px] ml-[8px] cursor-pointer"></i>
+
+                    </div>
+
+                </div>
+
+                <!-- Right Side -->
+                <button class="text-[15px] font-medium text-[#1877F2] hover:underline">View all</button>
+
+            </div>
+
+
+
+
+
+
+            <!------------------- Boxes -------------------->
+            <div class="mx-[24px] mt-[34px] w-[1360px] h-[525px] flex gap-[12px]">
+
+                <!--------------------------- Intake ------------------------------->
+
+                <div class="w-[332px] h-[488px] bg-white rounded-[8px] border border-[#DADDE1] flex flex-col">
+
+                    <!-- Header -->
+                    <div class="h-[54px] mt-[14px] px-[16px] flex items-center justify-between">
+
+                        <div class="flex items-center gap-[6px]">
+
+                            <h2 class="text-[20px] font-semibold">Intake</h2>
+
+                            <i class="fa-solid fa-circle-info text-[13px] mt-[2px] text-gray-600"></i>
+
+                        </div>
+
+                        <div class="flex items-center gap-[10px]">
+
+                            <div class="w-[24px] h-[24px] rounded-full bg-[#F0F2F5] flex items-center justify-center text-[12px] font-semibold">
+                                27
+                            </div>
+
+                            <button class="w-[28px] h-[28px] rounded-full hover:bg-[#F0F2F5] transition">
+                                <i class="fa-solid fa-ellipsis text-[14px] text-[#65676B]"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Cards -->
+                    <div class="flex-1 px-[10px] pb-[10px] py-[10px] space-y-[12px]">
+
+                        <!-------------------- Card 1 ------------------------>
+
+                        <div class="w-full h-[78px] bg-white border border-[#E4E6EB] rounded-[8px] px-[12px] flex justify-between items-center hover:shadow-md transition cursor-pointer">
+
+                            <div class="flex items-center">
+
+                                <div class="relative">
+
+                                    <img src="anas.jpg" class="w-[44px] h-[44px] rounded-full object-cover">
+
+                                    <img src="instagram.png" class="absolute bottom-[-2px] right-[-2px] w-[18px] h-[18px] rounded-full bg-white">
+
+                                </div>
+
+                                <div class="ml-[12px]">
+
+                                    <h3 class="text-[18px] font-semibold">Anas</h3>
+
+                                    <p class="inline-block mt-[5px] px-[8px] py-[2px] rounded-[4px] bg-[#F0F2F5] text-[13px] text-[#1C1E21]">Paid</p>
+
+                                </div>
+
+                            </div>
+
+                            <button class="w-[28px] h-[28px] rounded-full hover:bg-[#F0F2F5] transition">
+                                <i class="fa-solid fa-ellipsis-vertical text-[#65676B]"></i>
+                            </button>
+
+                        </div>
+
+                        <!------------------- Card 2 ---------------------->
+
+                        <div class="w-full h-[78px] bg-white border border-[#E4E6EB] rounded-[8px] px-[12px] flex justify-between items-center hover:shadow-md transition cursor-pointer">
+
+                            <div class="flex items-center">
+
+                                <div class="relative">
+                                    <img src="anshad.jpg" class="w-[44px] h-[44px] rounded-full object-cover">
+                                    <img src="instagram.png" class="absolute bottom-[-2px] right-[-2px] w-[18px] h-[18px] rounded-full bg-white">
+                                </div>
+                                    
+                                <div class="ml-[12px]">
+
+                                    <h3 class="text-[15px] font-semibold text-[#1C1E21]">Anshad</h3>
+                                    <p class="inline-block mt-[5px] px-[8px] py-[2px] rounded-[4px] bg-[#F0F2F5] text-[13px] text-[#1C1E21]">Paid</p>
+                                </div>
+                            </div>
+                            
+                            <button class="w-[28px] h-[28px] rounded-full hover:bg-[#F0F2F5] transition">
+                                <i class="fa-solid fa-ellipsis-vertical text-[#65676B]"></i>
+                            </button>
+                        </div>
+                                    
+
+                                        
+                                    
+
+                                    
+
+                                    
+
+
+
+
+
+
+                        <!--------------------- Card 3 ------------------------>
+
+                        <div class="w-full h-[78px] bg-white border border-[#E4E6EB] rounded-[8px] px-[12px] flex justify-between items-center hover:shadow-md transition cursor-pointer">
+
+                            <div class="flex items-center">
+
+                                <div class="relative">
+
+                                    <img src="mubarak.jpg" class="w-[44px] h-[44px] rounded-full object-cover">
+                                    
+
+                                    <img src="messenger.png" class="absolute bottom-[-2px] right-[-2px] w-[18px] h-[18px] rounded-full bg-white">
+                                    
+
+                                </div>
+
+                                <div class="ml-[12px]">
+
+                                    <h3 class="text-[15px] font-semibold text-[#1C1E21]">Mubarak</h3>
+                                        
+                                    <p class="inline-block mt-[5px] px-[8px] py-[2px] rounded-[4px] bg-[#F0F2F5] text-[13px] text-[#1C1E21]">Paid</p>
+                                    
+                                </div>
+
+                            </div>
+                                        
+                            <button class="w-[28px] h-[28px] rounded-full hover:bg-[#F0F2F5] transition">
+                                <i class="fa-solid fa-ellipsis-vertical text-[#65676B]"></i>
+                            </button>
+                                    
+                        </div>
+
+
+
+
+
+                        <!---------------------- Card 4 ------------------------>
+
+                        <div class="w-full h-[78px] bg-white border border-[#E4E6EB] rounded-[8px] px-[12px] flex justify-between items-center hover:shadow-md transition cursor-pointer">
+
+                            <div class="flex items-center">
+
+                                <div class="relative">
+
+                                    <img src="nishad.jpg"
+                                    class="w-[44px] h-[44px] rounded-full object-cover">
+
+                                    <img src="messenger.png"
+                                    class="absolute bottom-[-2px] right-[-2px] w-[18px] h-[18px] rounded-full bg-white">
+
+                                </div>
+
+                                <div class="ml-[12px]">
+
+                                    <h3 class="text-[15px] font-semibold text-[#1C1E21]">
+                                        Nishad
+                                    </h3>
+
+                                    <p class="inline-block mt-[5px] px-[8px] py-[2px] rounded-[4px] bg-[#F0F2F5] text-[13px] text-[#1C1E21]">Paid</p>
+
+                                </div>
+
+                            </div>
+
+                            <button class="w-[28px] h-[28px] rounded-full hover:bg-[#F0F2F5] transition">
+                                <i class="fa-solid fa-ellipsis-vertical text-[#65676B]"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-------------------------- Qualified --------------------------->
+
+                <div class="w-[332px] h-[488px] bg-white rounded-[8px] border border-[#DADDE1] flex flex-col">
+
+                    <!-- Header -->
+                    <div class="h-[54px] px-[16px] flex items-center justify-between">
+
+                        <div class="flex items-center gap-[6px]">
+
+                            <h2 class="text-[16px] font-semibold text-[#1C1E21]">Qualified</h2>
+                            <i class="fa-solid fa-circle-info text-[13px] text-[#65676B]"></i>
+                                
+                        </div>
+                            
+
+
+
+                        <div class="flex items-center gap-[10px]">
+
+                            <div class="w-[24px] h-[24px] rounded-full bg-[#F0F2F5] flex items-center justify-center text-[12px] font-semibold">
+                                1
+                            </div>
+
+                            <button class="w-[28px] h-[28px] rounded-full hover:bg-[#F0F2F5] transition">
+                                <i class="fa-solid fa-ellipsis text-[14px] text-[#65676B]"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Card Area -->
+                    <div class="flex-1 px-[10px] pt-[10px]">
+
+                        
+                        <div class="w-full h-[78px] bg-white border border-[#E4E6EB] rounded-[8px] px-[12px] flex justify-between items-center shadow-[0_1px_2px_rgba(0,0,0,0.08)] hover:shadow-[0_2px_8px_rgba(0,0,0,0.12)] transition cursor-pointer">
+                        
+                        
+                            <div class="flex items-center">
+
+                                <!-- Profile -->
+                                <div class="relative">
+
+                                    <img src="shazz.jpg" class="w-[44px] h-[44px] rounded-full object-cover">
+                                    
+                                    <img src="instagram.png" class="absolute bottom-[-2px] right-[-2px] w-[18px] h-[18px] rounded-full bg-white">
+                                    
+                                </div>
+                                
+                                <!-- Name -->
+                                <div class="ml-[12px]">
+
+                                    <h3 class="text-[15px] font-semibold text-[#1C1E21]">Shazz</h3>
+
+                                    <p class="inline-block mt-[5px] px-[8px] py-[2px] rounded-[4px] bg-[#F0F2F5] text-[13px] text-[#1C1E21]">Paid</p>
+                                </div>
+                                       
+                            </div>
+                                    
+                            <!-- Menu -->
+                            <button class="w-[28px] h-[28px] rounded-full hover:bg-[#F0F2F5] transition">
+
+                                <i class="fa-solid fa-ellipsis-vertical text-[#65676B]"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                                    
+                                    
+                <!------------------------- Converted ------------------------->
+
+                <div class="w-[332px] h-[488px] bg-white rounded-[8px] border border-[#DADDE1] flex flex-col">
+
+                    <!-- Header -->
+                    <div class="h-[54px] px-[16px] flex items-center justify-between">
+
+                        <div class="flex items-center gap-[6px]">
+
+                            <h2 class="text-[16px] font-semibold text-[#1C1E21]">Converted</h2>
+                            <i class="fa-solid fa-circle-info text-[13px] text-[#65676B]"></i>
+                        </div>
+                            
+                        <div class="flex items-center gap-[10px]">
+
+                            <div class="w-[24px] h-[24px] rounded-full bg-[#F0F2F5] flex items-center justify-center text-[12px] font-semibold">
+                                0
+                            </div>
+
+                            <button class="w-[28px] h-[28px] rounded-full hover:bg-[#F0F2F5] transition">
+                                <i class="fa-solid fa-ellipsis text-[14px] text-[#65676B]"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+                            
+
+                    <div class="flex-1 flex flex-col justify-center items-center px-[28px]">
+
+                    
+                        <img src="lends image.png" class="w-[150px] h-[150px] object-contain">
+
+                        <h3 class="mt-[18px] text-[17px] font-semibold text-[#1C1E21]">No Converted leads</h3>
+
+                        <p class="mt-[8px] text-[14px] text-center text-[#65676B] w-[245px]">Move leads to this stage if they have made an agreement or transaction with your business.</p> 
+                    </div>
+                </div>
+
+                        
+                        
+
+                        
+                        
+                        
+
+
+
+
+                <!----------------------- Custom Stage ------------------------>
+
+                <div class="w-[332px] h-[488px] bg-white rounded-[8px] border border-[#DADDE1] flex flex-col">
+
+                    <!-- Body -->
+                    <div class="flex-1 flex flex-col justify-center items-center px-[28px]">
+
+                        <img src="lends-image2.png" class="w-[165px] h-[165px] object-contain">
+
+                        <h2 class="mt-[20px] text-[18px] font-semibold text-[#1C1E21] text-center">Add a custom stage</h2>
+                        
+                        <p class="mt-[10px] w-[245px] text-center text-[14px] leading-[22px] text-[#65676B]">Create your own pipeline stage to organize leads based on your business workflow.</p>
+                        
+                        <button class="mt-[22px] w-[170px] h-[40px] rounded-[6px] bg-[#1877F2] text-white text-[15px] font-medium hover:bg-[#166FE5] transition">
+                            Add custom stage
+                        </button>
+                    </div>
+                </div>
+                            
+                            
+            </div>
+                            
+                            
+                            
+                           
+                           
+                           
+        </div>
+                           
+                           
+
+    </div>
+
+</div>
+                            
+                        
+</body>
+</html>
+                                    
+
+
+                        
+                        
+                        
+                        
+
+
+
+
+
+
+
+
